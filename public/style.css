@@ -1,0 +1,138 @@
+:root {
+    color-scheme: dark;
+    font-family: system-ui, sans-serif;
+    background: #0b1120;
+    color: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 24px;
+}
+
+header {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 16px 0 8px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+p {
+    color: #94a3b8;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #172554;
+    color: #93c5fd;
+    font-size: 13px;
+}
+
+.card {
+    padding: 24px;
+    margin-bottom: 24px;
+    background: #111827;
+    border: 1px solid #263244;
+    border-radius: 12px;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.metric {
+    padding: 16px;
+    background: #0b1120;
+    border-radius: 8px;
+}
+
+.metric span {
+    display: block;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.metric strong {
+    font-size: 22px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+pre {
+    padding: 20px;
+    background: #0b1120;
+    border-radius: 8px;
+    color: #86efac;
+    overflow: auto;
+}
+
+.architecture {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    color: #94a3b8;
+}
+
+.node {
+    width: 220px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    background: #172554;
+    color: #e2e8f0;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.healthy {
+    color: #4ade80;
+}
+
+.unhealthy {
+    color: #f87171;
+}

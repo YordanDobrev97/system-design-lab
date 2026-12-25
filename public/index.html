@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>System Design Lab</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header>
+            <span class="badge">v0.1.0</span>
+            <h1>System Design Lab</h1>
+            <p>Exploring distributed systems through practical experiments.</p>
+        </header>
+
+        <section class="card">
+            <h2>System Health</h2>
+
+            <div class="metrics">
+                <div class="metric">
+                    <span>Status</span>
+                    <strong id="status">Unknown</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Uptime</span>
+                    <strong id="uptime">-</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Instance ID</span>
+                    <strong id="instance-id">-</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Latency</span>
+                    <strong id="latency">-</strong>
+                </div>
+            </div>
+
+            <button id="health-check">Check health</button>
+
+            <pre id="response">Waiting for request...</pre>
+        </section>
+
+        <section class="card">
+            <h2>Architecture</h2>
+
+            <div class="architecture">
+                <div class="node">Browser</div>
+                <span>↓ HTTP</span>
+                <div class="node">Express Server</div>
+            </div>
+        </section>
+
+        <footer>
+            Phase 01 · Single Server Architecture
+        </footer>
+    </main>
+</body>
+</html>
